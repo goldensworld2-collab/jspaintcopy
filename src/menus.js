@@ -71,14 +71,6 @@ var menus = {
 			description: "",
 		},
 		____________________________,
-		{
-			item: "E&xit",
-			shortcut: "Alt+F4",
-			action: function(){
-				close();
-			},
-			description: "Quits Paint.",
-		}
 	],
 	"&Edit": [
 		{
